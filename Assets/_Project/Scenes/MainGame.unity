@@ -167,7 +167,7 @@ MonoBehaviour:
   inputProvider: {fileID: 156330139}
   stageContainer: {fileID: 156330141}
   visualBounceStrength: 1
-  notePrefab: {fileID: 8917404187581649371, guid: 8546f9ecbd3bc44d3bbd1fee320ac0ba, type: 3}
+  notePrefab: {fileID: 4430040233665798281, guid: 0fae5a43cb7f84db6a5894f2d404cf3e, type: 3}
   centerPoint: {fileID: 1230841982}
   spawnRadius: 8
   laneCount: 5

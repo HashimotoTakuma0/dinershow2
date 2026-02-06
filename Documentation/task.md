@@ -20,4 +20,4 @@
 - [/] Content Production (AI Assist)
     - [x] Generate Concept Art (Illumination Style)
     - [ ] Generate Game Music (Suno/Udio)
-    - [/] Create/Import 3D Models
+    - [/] Create/Import 3D Models (Burger Done, Dino Pending)
