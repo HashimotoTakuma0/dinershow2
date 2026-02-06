@@ -1,0 +1,92 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!687078895 &4343727234628468602
+SpriteAtlas:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: dinosaur_animation
+  m_EditorData:
+    serializedVersion: 2
+    textureSettings:
+      serializedVersion: 2
+      anisoLevel: 1
+      compressionQuality: 50
+      maxTextureSize: 2048
+      textureCompression: 0
+      filterMode: 1
+      generateMipMaps: 0
+      readable: 0
+      crunchedCompression: 0
+      sRGB: 1
+    platformSettings: []
+    packingSettings:
+      serializedVersion: 2
+      padding: 4
+      blockOffset: 1
+      allowAlphaSplitting: 0
+      enableRotation: 0
+      enableTightPacking: 0
+    variantMultiplier: 1
+    packables:
+    - {fileID: 102900000, guid: ebc77718c26dca147984c5db4e0a52a3, type: 3}
+    totalSpriteSurfaceArea: 6013440
+    bindAsDefault: 1
+  m_MasterAtlas: {fileID: 0}
+  m_PackedSprites:
+  - {fileID: 21300000, guid: 76a8e0803731a4149a94506998a06a20, type: 3}
+  - {fileID: 21300000, guid: 52950fa1f9abecb4fbebcc01c3901e74, type: 3}
+  - {fileID: 21300000, guid: 5df17a122f18f42f491f5cccc6ab0a14, type: 3}
+  - {fileID: 21300000, guid: eba8d1222016f6e489bfd5e169bb9986, type: 3}
+  - {fileID: 21300000, guid: 624ab372d8c613a4290bb5b8df94125c, type: 3}
+  - {fileID: 21300000, guid: ad7ae233f466705438bef1ff2809e4b7, type: 3}
+  - {fileID: 21300000, guid: 468902d374f094382abf59e68688ab0d, type: 3}
+  - {fileID: 21300000, guid: 068b382425a349743a83efda49e30c54, type: 3}
+  - {fileID: 21300000, guid: 1bc85e66102c9e64693169045cf8655b, type: 3}
+  - {fileID: 21300000, guid: 932a7407ada066645b018c4627289b78, type: 3}
+  - {fileID: 21300000, guid: 19269607c219ac342b6d35e9836e31bf, type: 3}
+  - {fileID: 21300000, guid: 637daf67297cfdf49a0473c3d48773f1, type: 3}
+  - {fileID: 21300000, guid: 03d22ce757b134c56afdf801eb75aa01, type: 3}
+  - {fileID: 21300000, guid: 2f5697293ec093949ab7011678e90b01, type: 3}
+  - {fileID: 21300000, guid: ef423539c13cbaf40a9283b14b23b941, type: 3}
+  - {fileID: 21300000, guid: c465a03a4fbd95e49b885f3798940f5a, type: 3}
+  - {fileID: 21300000, guid: f4462f9b51c463540a5aee475ff85386, type: 3}
+  - {fileID: 21300000, guid: 6492ff2c246efe14a9660bb267df8873, type: 3}
+  - {fileID: 21300000, guid: 8493e27c3b6a36f4ebb2b7bbe8a98c33, type: 3}
+  - {fileID: 21300000, guid: 9972909c34dff3b46ad8592688787d62, type: 3}
+  - {fileID: 21300000, guid: e6672bbc3d570415c9f67921ad8c13ad, type: 3}
+  - {fileID: 21300000, guid: 7ce7194df388b5043830ea701080baa5, type: 3}
+  - {fileID: 21300000, guid: 2015b74e029d448edb35a30be42fdebd, type: 3}
+  - {fileID: 21300000, guid: bd10815f0cfb59e4fbeab4105c0e46a6, type: 3}
+  - {fileID: 21300000, guid: 281fb35feb372409bb241eb524964615, type: 3}
+  - {fileID: 21300000, guid: d81ca76f285ba3640b45182cba5cfdfd, type: 3}
+  m_PackedSpriteNamesToIndex:
+  - dinosaur_1_animation_7
+  - dinosaur_3_animation_5
+  - dinosaur_4_animation_4
+  - dinosaur_1_animation_1
+  - dinosaur_1_animation_4
+  - dinosaur_3_animation_4
+  - dinosaur_4_animation_2
+  - dinosaur_1_animation_2
+  - dinosaur_2_animation_3
+  - dinosaur_2_animation_4
+  - dinosaur_2_animation_5
+  - dinosaur_2_animation_7
+  - dinosaur_4_animation_1
+  - dinosaur_3_animation_2
+  - dinosaur_2_animation_6
+  - dinosaur_2_animation_2
+  - dinosaur_3_animation_6
+  - dinosaur_1_animation_3
+  - dinosaur_2_animation_1
+  - dinosaur_1_animation_5
+  - dinosaur_4_animation_6
+  - dinosaur_1_animation_6
+  - dinosaur_4_animation_5
+  - dinosaur_3_animation_3
+  - dinosaur_4_animation_3
+  - dinosaur_3_animation_1
+  m_Tag: dinosaur_animation
+  m_IsVariant: 0
