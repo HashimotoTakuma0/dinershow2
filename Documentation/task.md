@@ -1,0 +1,23 @@
+# Tasks
+
+- [x] Project Design & Strategy
+    - [x] Create Design Document (Vision, Art Style, Tech Stack)
+    - [x] Define AI Asset Pipeline (Music, 3D, Textures)
+    - [x] Propose Unity Project Structure & Architecture
+- [x] System Architecture & Core Setup
+    - [x] Create Director Structure
+    - [x] Implement GameService (Service Locator)
+    - [x] Implement GyroInputProvider
+    - [x] Implement LaneDirector
+- [x] Audio Analysis & Procedural Spawning
+    - [x] Implement BeatConductor (FFT Analysis)
+    - [x] Update LaneDirector to spawn notes on beat
+    - [x] Create FoodNote logic
+- [ ] Prototype Development (Vertical Slice)
+    - [x] Setup URP Project & Lighting Environment
+    - [x] Implement robust Core Mechanics (Rewritten)
+    - [x] Integrate Audio Analysis / Beat Detection
+- [/] Content Production (AI Assist)
+    - [x] Generate Concept Art (Illumination Style)
+    - [ ] Generate Game Music (Suno/Udio)
+    - [/] Create/Import 3D Models
